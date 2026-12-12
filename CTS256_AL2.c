@@ -6,7 +6,7 @@
 #  Code to processs the "rules" and "excptions" published on GitHub              #
 #  Details of the sources and credits on the associated rules_array.c            #
 #                                                                                #
-#  Derek Woodroffe - Extreme Kits - extkits.co.uk -  20-8-2006	                 #
+#  Derek Woodroffe - Extreme Kits - extkits.co.uk -  20-8-2026	                 #
 #                                                                                #
 ##################################################################################
 */
